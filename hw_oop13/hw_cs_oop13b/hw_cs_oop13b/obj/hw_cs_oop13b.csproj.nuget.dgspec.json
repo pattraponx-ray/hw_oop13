@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Pattarapon_OOP\\hw_oop13\\hw_cs_oop13b\\hw_cs_oop13b\\hw_cs_oop13b.csproj": {}
+  },
+  "projects": {
+    "D:\\Pattarapon_OOP\\hw_oop13\\hw_cs_oop13b\\hw_cs_oop13b\\hw_cs_oop13b.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Pattarapon_OOP\\hw_oop13\\hw_cs_oop13b\\hw_cs_oop13b\\hw_cs_oop13b.csproj",
+        "projectName": "hw_cs_oop13b",
+        "projectPath": "D:\\Pattarapon_OOP\\hw_oop13\\hw_cs_oop13b\\hw_cs_oop13b\\hw_cs_oop13b.csproj",
+        "packagesPath": "C:\\Users\\ACER\\.nuget\\packages\\",
+        "outputPath": "D:\\Pattarapon_OOP\\hw_oop13\\hw_cs_oop13b\\hw_cs_oop13b\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ACER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
